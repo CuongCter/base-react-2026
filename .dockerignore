@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+.git
+.github
+.husky
+.vscode
+.claude
+*.local
+.env
+Dockerfile
+.dockerignore

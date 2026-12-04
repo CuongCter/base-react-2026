@@ -1,0 +1,42 @@
+{
+  "title": "Components",
+  "description": "Thư viện component của dự án: ví dụ chạy trực tiếp, code mẫu và hướng dẫn sử dụng.",
+  "searchPlaceholder": "Tìm component...",
+  "noResults": "Không tìm thấy component nào.",
+  "categories": {
+    "actions": "Hành động",
+    "forms": "Form",
+    "dataDisplay": "Hiển thị dữ liệu",
+    "feedback": "Phản hồi",
+    "overlay": "Lớp phủ",
+    "navigation": "Điều hướng",
+    "layout": "Bố cục",
+    "access": "Phân quyền"
+  },
+  "source": {
+    "ui": "shadcn/ui",
+    "app": "App"
+  },
+  "sections": {
+    "import": "Import",
+    "install": "Cài đặt",
+    "examples": "Ví dụ",
+    "props": "Props",
+    "notes": "Lưu ý khi sử dụng"
+  },
+  "tabs": {
+    "preview": "Xem trước",
+    "code": "Code"
+  },
+  "props": {
+    "name": "Prop",
+    "type": "Kiểu",
+    "default": "Mặc định",
+    "description": "Mô tả"
+  },
+  "copy": "Sao chép code",
+  "copied": "Đã sao chép",
+  "previous": "Trước",
+  "next": "Tiếp",
+  "docsLanguage": ""
+}

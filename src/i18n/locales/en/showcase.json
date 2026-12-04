@@ -1,0 +1,42 @@
+{
+  "title": "Components",
+  "description": "The project's component library: live examples, sample code and usage guidelines.",
+  "searchPlaceholder": "Search components...",
+  "noResults": "No component found.",
+  "categories": {
+    "actions": "Actions",
+    "forms": "Forms",
+    "dataDisplay": "Data display",
+    "feedback": "Feedback",
+    "overlay": "Overlay",
+    "navigation": "Navigation",
+    "layout": "Layout",
+    "access": "Access control"
+  },
+  "source": {
+    "ui": "shadcn/ui",
+    "app": "App"
+  },
+  "sections": {
+    "import": "Import",
+    "install": "Installation",
+    "examples": "Examples",
+    "props": "Props",
+    "notes": "Usage notes"
+  },
+  "tabs": {
+    "preview": "Preview",
+    "code": "Code"
+  },
+  "props": {
+    "name": "Prop",
+    "type": "Type",
+    "default": "Default",
+    "description": "Description"
+  },
+  "copy": "Copy code",
+  "copied": "Copied",
+  "previous": "Previous",
+  "next": "Next",
+  "docsLanguage": "The guides are written in Vietnamese."
+}

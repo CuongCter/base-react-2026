@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "main": "Điều hướng",
+    "dashboard": "Tổng quan",
+    "management": "Quản lý",
+    "users": "Người dùng",
+    "developer": "Nhà phát triển",
+    "components": "Components"
+  },
+  "actions": {
+    "create": "Tạo mới",
+    "edit": "Sửa",
+    "delete": "Xoá",
+    "save": "Lưu",
+    "cancel": "Huỷ",
+    "confirm": "Xác nhận",
+    "close": "Đóng",
+    "search": "Tìm kiếm",
+    "reset": "Đặt lại",
+    "retry": "Thử lại",
+    "back": "Quay lại",
+    "goHome": "Về trang chủ",
+    "logout": "Đăng xuất",
+    "openMenu": "Mở menu"
+  },
+  "theme": {
+    "label": "Giao diện",
+    "light": "Sáng",
+    "dark": "Tối",
+    "system": "Theo hệ thống"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "table": {
+    "noResults": "Không có dữ liệu.",
+    "rowsPerPage": "Số dòng mỗi trang",
+    "pageOf": "Trang {{page}} / {{total}}",
+    "totalRows": "Tổng {{count, number}} bản ghi",
+    "firstPage": "Trang đầu",
+    "previousPage": "Trang trước",
+    "nextPage": "Trang sau",
+    "lastPage": "Trang cuối",
+    "actions": "Thao tác",
+    "sortAsc": "Tăng dần",
+    "sortDesc": "Giảm dần",
+    "all": "Tất cả"
+  },
+  "errors": {
+    "generic": "Đã có lỗi xảy ra. Vui lòng thử lại.",
+    "network": "Không kết nối được tới máy chủ.",
+    "unauthorized": "Phiên đăng nhập đã hết hạn.",
+    "forbidden": "Bạn không có quyền thực hiện thao tác này.",
+    "notFoundTitle": "Không tìm thấy trang",
+    "notFoundDescription": "Trang bạn tìm không tồn tại hoặc đã bị di chuyển.",
+    "forbiddenTitle": "Không có quyền truy cập",
+    "forbiddenDescription": "Tài khoản của bạn không được phép xem trang này.",
+    "errorTitle": "Đã có lỗi xảy ra"
+  },
+  "validation": {
+    "required": "Trường này là bắt buộc",
+    "email": "Email không hợp lệ",
+    "minLength": "Tối thiểu {{count}} ký tự",
+    "maxLength": "Tối đa {{count}} ký tự"
+  }
+}

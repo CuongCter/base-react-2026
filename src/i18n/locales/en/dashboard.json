@@ -1,0 +1,13 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome, {{name}}",
+  "description": "A summary of system activity",
+  "stats": {
+    "totalUsers": "Total users",
+    "activeUsers": "Active",
+    "inactiveUsers": "Inactive",
+    "admins": "Administrators"
+  },
+  "byRole": "Users by role",
+  "recentUsers": "Newest users"
+}

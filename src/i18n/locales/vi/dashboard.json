@@ -1,0 +1,13 @@
+{
+  "title": "Tổng quan",
+  "welcome": "Xin chào, {{name}}",
+  "description": "Tóm tắt hoạt động của hệ thống",
+  "stats": {
+    "totalUsers": "Tổng người dùng",
+    "activeUsers": "Đang hoạt động",
+    "inactiveUsers": "Ngưng hoạt động",
+    "admins": "Quản trị viên"
+  },
+  "byRole": "Phân bổ theo vai trò",
+  "recentUsers": "Người dùng mới nhất"
+}

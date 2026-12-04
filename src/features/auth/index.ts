@@ -1,0 +1,13 @@
+export { authApi } from './api/auth-api'
+export { Can } from './components/can'
+export { requirePermission } from './guards'
+export { useAuth, useCurrentUser } from './hooks/use-auth'
+export { useLogin } from './hooks/use-login'
+// LoginForm is intentionally not re-exported: import it from './components/login-form'
+// so react-hook-form stays out of the main bundle (only the login route needs it).
+export { useLogout } from './hooks/use-logout'
+export { usePermission, usePermissionChecker } from './hooks/use-permission'
+export { loginSchema, type LoginInput } from './schemas'
+export { ensureSession, setupAuth } from './session'
+export { useAuthStore, type AuthStatus } from './store'
+export type { AuthUser } from './types'

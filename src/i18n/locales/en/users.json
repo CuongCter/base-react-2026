@@ -1,0 +1,31 @@
+{
+  "title": "Users",
+  "description": "Manage user accounts and permissions",
+  "fields": {
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "status": "Status",
+    "createdAt": "Created at"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "editor": "Editor",
+    "viewer": "Viewer"
+  },
+  "statuses": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "searchPlaceholder": "Search by name or email...",
+  "createTitle": "Create user",
+  "createDescription": "Fill in the details to create a new account.",
+  "editTitle": "Edit user",
+  "editDescription": "Update the account details.",
+  "deleteTitle": "Delete user?",
+  "deleteDescription": "The account \"{{name}}\" will be permanently deleted. This cannot be undone.",
+  "created": "User created",
+  "updated": "User updated",
+  "deleted": "User deleted",
+  "emailTaken": "This email is already in use"
+}

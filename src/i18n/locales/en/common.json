@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "main": "Navigation",
+    "dashboard": "Dashboard",
+    "management": "Management",
+    "users": "Users",
+    "developer": "Developer",
+    "components": "Components"
+  },
+  "actions": {
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "search": "Search",
+    "reset": "Reset",
+    "retry": "Retry",
+    "back": "Back",
+    "goHome": "Go home",
+    "logout": "Log out",
+    "openMenu": "Open menu"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "table": {
+    "noResults": "No results.",
+    "rowsPerPage": "Rows per page",
+    "pageOf": "Page {{page}} of {{total}}",
+    "totalRows": "{{count, number}} records in total",
+    "firstPage": "First page",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "lastPage": "Last page",
+    "actions": "Actions",
+    "sortAsc": "Ascending",
+    "sortDesc": "Descending",
+    "all": "All"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Cannot reach the server.",
+    "unauthorized": "Your session has expired.",
+    "forbidden": "You are not allowed to perform this action.",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist or has been moved.",
+    "forbiddenTitle": "Access denied",
+    "forbiddenDescription": "Your account is not allowed to view this page.",
+    "errorTitle": "Something went wrong"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Invalid email address",
+    "minLength": "At least {{count}} characters",
+    "maxLength": "At most {{count}} characters"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Người dùng",
+  "description": "Quản lý tài khoản và phân quyền người dùng",
+  "fields": {
+    "name": "Họ tên",
+    "email": "Email",
+    "role": "Vai trò",
+    "status": "Trạng thái",
+    "createdAt": "Ngày tạo"
+  },
+  "roles": {
+    "admin": "Quản trị viên",
+    "editor": "Biên tập viên",
+    "viewer": "Người xem"
+  },
+  "statuses": {
+    "active": "Hoạt động",
+    "inactive": "Ngưng hoạt động"
+  },
+  "searchPlaceholder": "Tìm theo tên hoặc email...",
+  "createTitle": "Tạo người dùng",
+  "createDescription": "Điền thông tin để tạo tài khoản mới.",
+  "editTitle": "Sửa người dùng",
+  "editDescription": "Cập nhật thông tin tài khoản.",
+  "deleteTitle": "Xoá người dùng?",
+  "deleteDescription": "Tài khoản \"{{name}}\" sẽ bị xoá vĩnh viễn. Thao tác này không thể hoàn tác.",
+  "created": "Đã tạo người dùng",
+  "updated": "Đã cập nhật người dùng",
+  "deleted": "Đã xoá người dùng",
+  "emailTaken": "Email đã được sử dụng"
+}
